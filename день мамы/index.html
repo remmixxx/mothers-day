@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f5">
+  <title>Для самой любимой мамы ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true"></div>
+  <header class="header" id="top">
+    <a class="brand" href="#home" aria-label="На главную">для мамы <span>♡</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">О тебе</a><a href="#memories">Воспоминания</a><a href="#reasons">Почему ты лучшая</a>
+      <a href="#letter">Письмо</a><a href="#bouquet">Букет</a><a href="#surprise">Сюрприз</a>
+    </nav>
+    <button class="music-toggle" id="musicToggle" type="button">♫ <span>Включить музыку</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">♡ маленький подарок с большой любовью ♡</p>
+        <h1>Для самой<br><em>любимой</em> мамы</h1>
+        <p class="lead">Я не всегда говорю это вслух, но ты — один из самых дорогих людей в моей жизни.</p>
+        <a class="btn" href="#letter">Прочитать моё письмо <span>↓</span></a>
+        <p class="tiny-note">Сделано специально для тебя. С любовью ♡</p>
+      </div>
+      <div class="hero-art reveal">
+        <div class="hero-image-frame">
+          <!-- Замени hero.jpg на свою фотографию или оставь цветочную иллюстрацию -->
+          <img src="images/hero.jpg" alt="Нежный букет для мамы" onerror="this.style.display='none';this.parentElement.classList.add('flower-fallback')">
+          <div class="fallback-text">мамочка<br><span>♡</span></div>
+        </div>
+        <span class="float-heart heart-one">♡</span><span class="float-heart heart-two">✿</span>
+      </div>
+      <a class="scroll-cue" href="#about">листай ниже <span>⌄</span></a>
+    </section>
+
+    <section class="section intro-section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">САМЫЙ РОДНОЙ ЧЕЛОВЕК</p><h2>Немного <em>о тебе</em></h2></div>
+      <div class="intro-card reveal">
+        <div class="intro-mark">“</div>
+        <p>Мама, ты умеешь делать обычные дни теплее. В твоей заботе столько любви, что иногда я даже не замечаю, сколько всего ты для меня делаешь. Но я замечаю. И очень ценю.</p>
+        <p>Спасибо за терпение, поддержку, доброту и за то, что рядом с тобой всегда есть место, где меня любят просто за то, что я есть.</p>
+        <span class="signature">Обнимаю крепко ♡</span>
+      </div>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading reveal"><p class="eyebrow">НАШИ МАЛЕНЬКИЕ ИСТОРИИ</p><h2>Моменты, которые <em>греют</em></h2><p class="section-desc"></p></div>
+      <div class="memory-grid">
+        <figure class="memory-card tall reveal"><img src="images/photo-1.jpg" alt="Наше воспоминание 1"><figcaption>Счастливые моменты ♡</figcaption></figure>
+        <figure class="memory-card reveal"><img src="images/photo-3.jpg" alt="Наше воспоминание 2"><figcaption>Когда мы вместе</figcaption></figure>
+        <figure class="memory-card reveal"><img src="images/photo-4.jpg" alt="Наше воспоминание 3"><figcaption>Тёплый день</figcaption></figure>
+        <figure class="memory-card reveal"><img src="images/photo-2.jpg" alt="Наше воспоминание 4"><figcaption>Снова мы вместе</figcaption></figure>
+      </div>
+      <p class="photo-tip">
+
+    <section class="section reasons-section" id="reasons">
+      <div class="section-heading reveal"><p class="eyebrow">ИХ НАМНОГО БОЛЬШЕ ДЕСЯТИ</p><h2>Почему ты <em>лучшая</em></h2><p class="section-desc">Нажимай на карточки — в каждой спрятана одна причина.</p></div>
+      <div class="reason-grid">
+        <button class="reason-card reveal"><span>01</span><b>Ты всегда рядом</b><small>нажми, чтобы открыть ♡</small><p>Даже когда мы далеко друг от друга, я знаю, что могу на тебя рассчитывать.</p></button>
+        <button class="reason-card reveal"><span>02</span><b>Ты умеешь поддержать</b><small>нажми, чтобы открыть ♡</small><p>Иногда достаточно одного твоего слова, чтобы стало легче.</p></button>
+        <button class="reason-card reveal"><span>03</span><b>Твоя забота</b><small>нажми, чтобы открыть ♡</small><p>Я вижу, сколько любви ты вкладываешь даже в самые обычные вещи.</p></button>
+        <button class="reason-card reveal"><span>04</span><b>Твоё большое сердце</b><small>нажми, чтобы открыть ♡</small><p>Ты умеешь согревать людей своим теплом и добротой.</p></button>
+        <button class="reason-card reveal"><span>05</span><b>С тобой уютно</b><small>нажми, чтобы открыть ♡</small><p>Рядом с тобой даже простой вечер становится особенным.</p></button>
+        <button class="reason-card reveal"><span>06</span><b>Ты веришь в меня</b><small>нажми, чтобы открыть ♡</small><p>Спасибо, что помогаешь мне становиться лучше и не сдаёшься в меня верить.</p></button>
+        <button class="reason-card reveal"><span>07</span><b>Твой смех</b><small>нажми, чтобы открыть ♡</small><p>Мне нравится видеть тебя счастливой и смеющейся.</p></button>
+        <button class="reason-card reveal"><span>08</span><b>Ты — это ты</b><small>нажми, чтобы открыть ♡</small><p>Мне не нужно искать причин: я люблю тебя просто за то, что ты моя мама.</p></button>
+      </div>
+    </section>
+
+    <section class="section habits-section" id="habits">
+      <div class="section-heading reveal"><p class="eyebrow">ТО, ЧТО ДЕЛАЕТ ТЕБЯ ТОБОЙ</p><h2>Твои маленькие <em>особенности</em></h2></div>
+      <div class="habits-box reveal">
+        <p>У каждой мамы есть свои фразы, привычки и маленькие традиции, которые невозможно перепутать ни с чем.</p>
+        <div class="quote-list">
+          <div>«Делу время, потехе час»</div>
+          <div>«Пришел, увидел, победил»</div>
+          <div>«Сделал дело, гуляй смело»</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading reveal"><p class="eyebrow">ОТКРЫТЬ, КОГДА ЗАХОЧЕТСЯ УЛЫБНУТЬСЯ</p><h2>Письмо для <em>мамы</em></h2></div>
+      <article class="letter reveal">
+        <div class="letter-top">МОЕЙ ЛЮБИМОЙ МАМЕ <span>♡</span></div>
+        <h3>Мамочка,</h3>
+        <p>я, наверное, не так часто говорю, насколько сильно тебя люблю. Иногда кажется, что ты и так всё знаешь, но сегодня мне хочется написать это отдельно.</p>
+        <p>Спасибо тебе за каждый день, за заботу, за бессонные переживания, за помощь и за то, что ты столько раз ставила моё счастье рядом со своим.</p>
+        <p>Я желаю тебе побольше поводов улыбаться, спокойных дней, крепкого здоровья, исполнения желаний и времени на себя. Пусть у тебя будет столько же тепла, сколько ты даришь мне.</p>
+        <p>Я очень тебя люблю. И всегда буду рад сделать для тебя что-нибудь хорошее — не только по праздникам.</p>
+        <div class="letter-sign">Рома <span>♡</span></div>
+      </article>
+    </section>
+
+    <section class="section sad-section" id="sad">
+      <div class="section-heading reveal"><p class="eyebrow">НА ВСЯКИЙ СЛУЧАЙ СОХРАНИ ЭТО</p><h2>Открой, когда тебе <em>грустно</em></h2><p class="section-desc">Небольшое напоминание, которое всегда будет здесь.</p></div>
+      <button class="envelope reveal" id="envelope" aria-expanded="false">
+        <span class="envelope-icon">✉</span><b>У тебя есть письмо</b><small>нажми, чтобы открыть</small>
+        <span class="envelope-message">Мам, пожалуйста, не грусти. Ты очень важна для меня. Даже если день выдался непростым, помни: ты не одна. Я тебя люблю, ценю и всегда хочу видеть счастливой. Обнимаю крепко-крепко. ♡</span>
+      </button>
+    </section>
+
+    <section class="section bouquet-section" id="bouquet">
+      <div class="section-heading reveal"><p class="eyebrow">ЦВЕТЫ, КОТОРЫЕ НЕ ЗАВЯНУТ</p><h2>Букет для <em>тебя</em></h2><p class="section-desc">Нажми на цветочки — каждый приготовил для тебя пожелание.</p></div>
+      <div class="bouquet">
+        <button class="flower f1" data-message="Пусть каждый день приносит тебе радость!">🌸</button>
+        <button class="flower f2" data-message="Желаю тебе крепкого здоровья и сил!">🌷</button>
+        <button class="flower f3" data-message="Пусть рядом всегда будут любящие люди!">🌺</button>
+        <button class="flower f4" data-message="Пусть сбывается даже то, о чём ты пока молчишь!">🌼</button>
+        <button class="flower f5" data-message="Побольше спокойствия, уюта и счастливых моментов!">🌹</button>
+      </div>
+      <p class="flower-message" id="flowerMessage" aria-live="polite">Выбери цветок ♡</p>
+    </section>
+
+    <section class="section promises-section" id="promises">
+      <div class="section-heading reveal"><p class="eyebrow">НЕ ТОЛЬКО СЛОВА</p><h2>Мои обещания <em>тебе</em></h2></div>
+      <div class="promise-list reveal">
+        <label><input type="checkbox"> Чаще говорить тебе, как сильно я тебя люблю.</label>
+        <label><input type="checkbox"> Помогать без напоминаний.</label>
+        <label><input type="checkbox"> Находить время для наших совместных прогулок и разговоров.</label>
+        <label><input type="checkbox"> Стараться чаще радовать тебя просто так.</label>
+        <label><input type="checkbox"> Крепко обнимать тебя при каждой возможности.</label>
+      </div>
+    </section>
+
+    <section class="section final-section" id="surprise">
+      <div class="final-flower">✿</div><p class="eyebrow">И САМОЕ ГЛАВНОЕ</p>
+      <h2>Мама, ты — <em>моё счастье</em></h2>
+      <p>Спасибо, что ты есть. Я очень тебя люблю!</p>
+      <button class="btn" id="confettiBtn">Отправить тебе миллион сердечек ♡</button>
+      <div class="final-sign">С любовью, твой сын</div>
+      <a class="back-top" href="#top">Вернуться наверх ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer">Сделано с любовью специально для мамы <span>♡</span></footer>
+  <audio id="backgroundMusic" src="mamont.mp3" preload="none" loop></audio>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
